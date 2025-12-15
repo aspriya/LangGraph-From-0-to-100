@@ -810,8 +810,8 @@ packages = ["agents", "utils"]
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/langchain-ai/langgraph-101.git
-cd langgraph-101
+git clone https://github.com/aspriya/LangGraph-From-0-to-100.git
+cd langgraph-From-0-to-100
 ```
 
 ### Step 2: Install UV (if not already installed)
